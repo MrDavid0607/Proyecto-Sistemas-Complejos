@@ -9,6 +9,8 @@ ComplexNet API propone una arquitectura para computación descentralizada sobre 
 La red real corre en **3 computadores** (un nodo por equipo, misma red local). Guía paso a paso:
 [docs/TRES_PCS.md](docs/TRES_PCS.md).
 
+**Video de sustentación de la Fase 3:** [ver / descargar (release `fase3-v1.0`)](https://github.com/MrDavid0607/Proyecto-Sistemas-Complejos/releases/tag/fase3-v1.0).
+
 ```powershell
 .\scripts\start_node.ps1 -Id nodo-02        # en cada PC (nodo-01, nodo-02, nodo-03)
 ```
